@@ -10,7 +10,7 @@ const links = [
   { label: 'Blogs' },
 ]
 
-const GITHUB_URL = 'https://github.com'
+const GITHUB_URL = 'https://github.com/ameer-maro/FLUXORA'
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
@@ -89,4 +89,3 @@ export default function Navbar() {
     </header>
   )
 }
-

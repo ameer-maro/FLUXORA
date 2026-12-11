@@ -45,7 +45,7 @@ export default function Footer() {
       <div className="foot__bottom">
         <span>© {new Date().getFullYear()} Fluxora. All rights reserved.</span>
         <div className="foot__social">
-          <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="Fluxora on GitHub">
+          <a href="https://github.com/ameer-maro/FLUXORA" target="_blank" rel="noreferrer" aria-label="Fluxora on GitHub">
             <GitHub />
           </a>
           <a href="#main" aria-label="Back to top">↑ Top</a>
@@ -54,4 +54,3 @@ export default function Footer() {
     </footer>
   )
 }
-
