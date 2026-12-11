@@ -13,8 +13,10 @@
   padding: calc(86px * var(--scale)) var(--gutter) calc(26px * var(--scale));
   background: linear-gradient(165deg, var(--ground) 0%, var(--ground-deep) 70%);
 }
+
 /* ---------- media ---------- */
 .hero__media { position: absolute; inset: 0; z-index: -1; }
+
 .hero__video {
   width: 100%;
   height: 100%;
@@ -25,6 +27,7 @@
   transition: opacity 1.1s var(--ease-out), transform 2.4s var(--ease-out);
 }
 .hero__video.is-ready { opacity: 1; transform: scale(1); }
+
 /* This footage is bright orange from the horizon rightwards and near-black in the
    upper left, so the scrim is asymmetric: a heavy left wash under the copy, a soft
    floor for the partner strip, and almost nothing over the subject. */
@@ -37,6 +40,7 @@
     linear-gradient(0deg, rgba(9, 2, 0, 0.78) 0%, rgba(9, 2, 0, 0.12) 28%, rgba(0, 0, 0, 0) 46%),
     linear-gradient(180deg, rgba(8, 2, 0, 0.5) 0%, rgba(0, 0, 0, 0) 22%);
 }
+
 .hero__rules {
   position: absolute;
   inset: 0;
@@ -47,6 +51,7 @@
 }
 .hero__rules span { width: 1px; background: rgba(255, 255, 255, 0.055); }
 .hero__rules span:nth-child(2) { margin-left: 14px; }
+
 /* ---------- layout ---------- */
 .hero__inner {
   flex: 1;
@@ -55,7 +60,9 @@
   align-content: center;
   gap: 40px;
 }
+
 .hero__lead { max-width: 640px; }
+
 /* ---------- fine print ---------- */
 .hero__note {
   display: flex;
@@ -75,6 +82,7 @@
   height: calc(20px * var(--ui-scale));
   flex: none;
 }
+
 /* ---------- headline ---------- */
 .hero__title {
   margin-top: calc(24px * var(--scale));
@@ -91,6 +99,7 @@
   font-style: italic;
   letter-spacing: -0.005em;
 }
+
 .hero__sub {
   margin-top: calc(20px * var(--scale));
   max-width: calc(410px * var(--scale));
@@ -98,6 +107,7 @@
   line-height: 1.58;
   color: var(--ink-soft);
 }
+
 /* ---------- CTA row ---------- */
 .hero__cta {
   display: flex;
@@ -106,6 +116,7 @@
   gap: calc(20px * var(--ui-scale));
   margin-top: calc(26px * var(--scale));
 }
+
 .hero__go { font-size: calc(15px * var(--ui-scale)); }
 .hero__go-dot {
   display: grid;
@@ -117,6 +128,7 @@
   color: #1a0600;
 }
 .hero__go-dot svg { width: 1.15em; height: 1.15em; }
+
 .hero__proof { display: flex; align-items: center; gap: 10px; }
 .hero__faces { display: flex; }
 .hero__faces i {
@@ -139,6 +151,7 @@
   font-weight: 550;
   color: rgba(255, 255, 255, 0.9);
 }
+
 /* ---------- stat cards ---------- */
 .hero__stats {
   display: flex;
@@ -148,6 +161,7 @@
   padding: 0;
   list-style: none;
 }
+
 .stat {
   position: relative;
   display: grid;
@@ -191,6 +205,7 @@
   height: 1px;
   background: rgba(255, 255, 255, 0.28);
 }
+
 /* ---------- ghost analytics panel ---------- */
 .hero__ghost {
   display: none;
@@ -229,6 +244,7 @@
   color: rgba(255, 255, 255, 0.4);
 }
 .ghost__copy { margin-top: 8px; font-size: 12.5px; line-height: 1.6; }
+
 /* ---------- footer band ---------- */
 .hero__foot {
   position: relative;
@@ -238,6 +254,7 @@
   gap: 24px;
   margin-top: calc(22px * var(--scale));
 }
+
 .hero__watermark {
   font-family: var(--font-display);
   font-size: clamp(3rem, 8vw, 7rem);
@@ -247,6 +264,7 @@
   color: rgba(255, 255, 255, 0.055);
   user-select: none;
 }
+
 .hero__partners { text-align: right; }
 .hero__partners-label {
   display: block;
@@ -275,6 +293,7 @@
   width: calc(17px * var(--ui-scale));
   height: calc(17px * var(--ui-scale));
 }
+
 /* ---------- entrance ---------- */
 .hero__note,
 .hero__title,
@@ -289,10 +308,12 @@
 .hero__cta { animation-delay: 0.2s; }
 .hero__stats { animation-delay: 0.28s; }
 .hero__foot { animation-delay: 0.36s; }
+
 @keyframes rise {
   from { opacity: 0; transform: translateY(22px); }
   to { opacity: 1; transform: none; }
 }
+
 /* ---------- responsive ---------- */
 @media (min-width: 1120px) {
   .hero__inner {
@@ -301,6 +322,7 @@
   }
   .hero__ghost { display: block; justify-self: end; }
 }
+
 @media (max-width: 860px) {
   .hero { padding-top: 108px; }
   .hero__rules { display: none; }
@@ -309,12 +331,14 @@
   .hero__partners ul { flex-wrap: wrap; }
   .hero__watermark { font-size: 3.4rem; }
 }
+
 @media (max-width: 560px) {
   .hero { --scale: 0.9; }
   .hero__title { letter-spacing: -0.03em; }
   .stat { flex: 1 1 140px; width: auto; }
   .hero__watermark { display: none; }
 }
+
 @media (prefers-reduced-motion: reduce) {
   .hero__video { opacity: 1; transform: none; }
   .hero__note,
