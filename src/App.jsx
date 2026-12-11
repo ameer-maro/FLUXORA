@@ -1,5 +1,7 @@
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
+import Footer from './components/Footer.jsx'
+
 export default function App() {
   return (
     <>
@@ -8,6 +10,7 @@ export default function App() {
       <main id="main">
         <Hero />
       </main>
+      <Footer />
     </>
   )
 }
