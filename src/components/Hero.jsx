@@ -1,14 +1,18 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, Globe, partners } from './icons.jsx'
 import './Hero.css'
+
 const stats = [
   { value: '150+', label: 'Projects delivered' },
   { value: '98%', label: 'Client satisfaction' },
 ]
+
 const bars = [34, 52, 44, 70, 88]
+
 export default function Hero() {
   const videoRef = useRef(null)
   const [ready, setReady] = useState(false)
+
   useEffect(() => {
     const video = videoRef.current
     if (!video) return
@@ -20,6 +24,7 @@ export default function Hero() {
       setReady(true)
     }
   }, [])
+
   return (
     <section className="hero">
       <div className="hero__media">
@@ -40,21 +45,25 @@ export default function Hero() {
           <span /><span /><span />
         </div>
       </div>
+
       <div className="hero__inner">
         <div className="hero__lead">
           <p className="hero__note">
             <Globe className="hero__note-icon" />
             <span>Hub support peoples from<br />all over the world</span>
           </p>
+
           <h1 className="hero__title">
             Technology<br />
             Crafted for All<br />
             Not <em>Machines</em>
           </h1>
+
           <p className="hero__sub">
             We create clear, intuitive, and accessible digital
             experiences shaped by real human behavior.
           </p>
+
           <div className="hero__cta">
             <a className="btn btn--flame hero__go" href="#main">
               Get started
@@ -73,6 +82,7 @@ export default function Hero() {
               </span>
             </div>
           </div>
+
           <ul className="hero__stats">
             {stats.map((stat) => (
               <li key={stat.label} className="stat">
@@ -84,6 +94,7 @@ export default function Hero() {
             ))}
           </ul>
         </div>
+
         <aside className="hero__ghost" aria-hidden="true">
           <div className="ghost__row">
             <div className="ghost__bars">
@@ -100,6 +111,7 @@ export default function Hero() {
           </p>
         </aside>
       </div>
+
       <div className="hero__foot">
         <span className="hero__watermark" aria-hidden="true">AIM</span>
         <div className="hero__partners">
