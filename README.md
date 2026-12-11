@@ -8,7 +8,7 @@ Fluxora is a warm ember landing page for a technology and design agency. It pair
 
 ## Live site
 
-[fluxora-site.vercel.app](https://fluxora-site.vercel.app)
+[fluxora-site.vercel.app](https://fluxora-site-ten.vercel.app)
 
 ## Stack
 
