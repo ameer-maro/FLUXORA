@@ -1,10 +1,11 @@
-import { ArrowRight, GitHub, Logo } from './icons.jsx'
+import { GitHub, Logo } from './icons.jsx'
 import './Footer.css'
 
-const columns = [
-  { title: 'Product', links: ['Features', 'How It Works', 'Pricing', 'Changelog'] },
-  { title: 'Company', links: ['About', 'Blogs', 'Careers', 'Contact'] },
-  { title: 'Resources', links: ['Docs', 'Support', 'Privacy', 'Terms'] },
+const links = [
+  { label: 'Explore', href: '#explore' },
+  { label: 'How It Works', href: '#how-it-works' },
+  { label: 'About', href: '#about' },
+  { label: 'Insights', href: '#insights' },
 ]
 
 export default function Footer() {
@@ -17,28 +18,15 @@ export default function Footer() {
             <span>Fluxora</span>
           </a>
           <p className="foot__tag">
-            Technology crafted for all, not <em>machines</em>.
+            Explore the technology shaping <em>tomorrow</em>.
           </p>
-          <form className="foot__form" onSubmit={(e) => e.preventDefault()}>
-            <label className="foot__form-label" htmlFor="foot-email">Get product updates</label>
-            <div className="foot__field">
-              <input id="foot-email" type="email" placeholder="you@company.com" autoComplete="email" />
-              <button type="submit" aria-label="Subscribe"><ArrowRight /></button>
-            </div>
-          </form>
         </div>
 
         <nav className="foot__cols" aria-label="Footer">
-          {columns.map((col) => (
-            <div key={col.title} className="foot__col">
-              <h3>{col.title}</h3>
-              <ul>
-                {col.links.map((label) => (
-                  <li key={label}><a href="#main">{label}</a></li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          <div className="foot__col">
+            <h3>Discover</h3>
+            <ul>{links.map((link) => <li key={link.label}><a href={link.href}>{link.label}</a></li>)}</ul>
+          </div>
         </nav>
       </div>
 

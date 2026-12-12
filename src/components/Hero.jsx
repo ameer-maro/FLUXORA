@@ -3,8 +3,8 @@ import { ArrowRight, Globe, partners } from './icons.jsx'
 import './Hero.css'
 
 const stats = [
-  { value: '150+', label: 'Projects delivered' },
-  { value: '98%', label: 'Client satisfaction' },
+  { value: 'AI', label: 'Intelligent tools' },
+  { value: 'WEB', label: 'Connected world' },
 ]
 
 const bars = [34, 52, 44, 70, 88]
@@ -50,23 +50,23 @@ export default function Hero() {
         <div className="hero__lead">
           <p className="hero__note">
             <Globe className="hero__note-icon" />
-            <span>Hub support peoples from<br />all over the world</span>
+            <span>Ideas shaping the next<br />generation of technology</span>
           </p>
 
           <h1 className="hero__title">
+            Explore<br />
             Technology<br />
-            Crafted for All<br />
-            Not <em>Machines</em>
+            For <em>Everyone</em>
           </h1>
 
           <p className="hero__sub">
-            We create clear, intuitive, and accessible digital
-            experiences shaped by real human behavior.
+            Understand the ideas, systems, and breakthroughs changing
+            how we live, work, and connect.
           </p>
 
           <div className="hero__cta">
-            <a className="btn btn--flame hero__go" href="#main">
-              Get started
+            <a className="btn btn--flame hero__go" href="#explore">
+              Start exploring
               <span className="hero__go-dot" aria-hidden="true"><ArrowRight /></span>
             </a>
             <div className="hero__proof">
@@ -77,8 +77,8 @@ export default function Hero() {
                 <i style={{ '--a': '#d8434b', '--b': '#ff8a8f' }} />
               </div>
               <span className="hero__proof-text">
-                <strong>650+ Happy Clients</strong>
-                Live Support
+                <strong>Ideas for everyone</strong>
+                Explore what comes next
               </span>
             </div>
           </div>
@@ -104,16 +104,16 @@ export default function Hero() {
             </div>
             <p className="ghost__kpi"><strong>+42%</strong>Experience<br />Performance</p>
           </div>
-          <h2 className="ghost__title">Measure Real Impact</h2>
+          <h2 className="ghost__title">Explore Real Impact</h2>
           <p className="ghost__copy">
-            We track user response through meaningful metrics and
-            refine every detail until the experience feels effortless.
+            Discover how emerging technology changes the way
+            people learn, create, and connect.
           </p>
         </aside>
       </div>
 
       <div className="hero__foot">
-        <span className="hero__watermark" aria-hidden="true">AIM</span>
+        <span className="hero__watermark" aria-hidden="true">TECH</span>
         <div className="hero__partners">
           <span className="hero__partners-label">Our Partners</span>
           <ul>

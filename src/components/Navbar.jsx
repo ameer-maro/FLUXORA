@@ -1,13 +1,12 @@
 import { useEffect, useState } from 'react'
-import { Chevron, Close, GitHub, Logo, Menu, Star } from './icons.jsx'
+import { Close, GitHub, Logo, Menu, Star } from './icons.jsx'
 import './Navbar.css'
 
 const links = [
-  { label: 'Features', hasMenu: true },
-  { label: 'How It Works' },
-  { label: 'About' },
-  { label: 'Product' },
-  { label: 'Blogs' },
+  { label: 'Explore', href: '#explore' },
+  { label: 'How It Works', href: '#how-it-works' },
+  { label: 'About', href: '#about' },
+  { label: 'Insights', href: '#insights' },
 ]
 
 const GITHUB_URL = 'https://github.com/ameer-maro/FLUXORA'
@@ -31,9 +30,8 @@ export default function Navbar() {
         <ul>
           {links.map((link) => (
             <li key={link.label}>
-              <a href="#main">
+              <a href={link.href}>
                 {link.label}
-                {link.hasMenu && <Chevron className="nav__chev" />}
               </a>
             </li>
           ))}
@@ -55,7 +53,7 @@ export default function Navbar() {
             Star
           </span>
         </a>
-        <a className="btn btn--light nav__cta" href="#main">Get Started</a>
+        <a className="btn btn--light nav__cta" href="#explore">Explore technology</a>
         <button
           className="nav__burger"
           type="button"
@@ -72,7 +70,7 @@ export default function Navbar() {
           <ul>
             {links.map((link) => (
               <li key={link.label}>
-                <a href="#main" onClick={() => setOpen(false)}>{link.label}</a>
+                <a href={link.href} onClick={() => setOpen(false)}>{link.label}</a>
               </li>
             ))}
             <li>
@@ -81,8 +79,8 @@ export default function Navbar() {
               </a>
             </li>
           </ul>
-          <a className="btn btn--flame nav__sheet-cta" href="#main" onClick={() => setOpen(false)}>
-            Get Started
+          <a className="btn btn--flame nav__sheet-cta" href="#explore" onClick={() => setOpen(false)}>
+            Explore technology
           </a>
         </div>
       )}
