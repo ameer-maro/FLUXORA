@@ -52,6 +52,15 @@ export default function Technology() {
           <article className="technology__card"><h3>How does technology reach everyone?</h3><p>Accessibility, affordability, and trust shape who can benefit from a new idea.</p></article>
         </div>
       </section>
+      <section className="technology__section" aria-labelledby="stories-title">
+        <p className="technology__eyebrow">Go deeper</p>
+        <h2 id="stories-title">Follow the story of technology.</h2>
+        <div className="technology__cards technology__links">
+          <a className="technology__card" href="/then-and-now"><h3>Before 2000 / After 2000</h3><p>Compare the tools and habits that shaped two eras.</p><span>Explore comparison →</span></a>
+          <a className="technology__card" href="/influencers"><h3>Technology influencers</h3><p>Meet people whose work changed how we build and connect.</p><span>Meet the people →</span></a>
+          <a className="technology__card" href="/top-25"><h3>25 influential people</h3><p>Browse a curated collection across computing and AI.</p><span>See all 25 →</span></a>
+        </div>
+      </section>
     </div>
   )
 }

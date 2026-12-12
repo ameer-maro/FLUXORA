@@ -3,10 +3,10 @@ import { Close, GitHub, Logo, Menu, Star } from './icons.jsx'
 import './Navbar.css'
 
 const links = [
-  { label: 'Explore', href: '#explore' },
-  { label: 'How It Works', href: '#how-it-works' },
-  { label: 'About', href: '#about' },
-  { label: 'Insights', href: '#insights' },
+  { label: 'Explore', href: '/#explore' },
+  { label: 'Then & Now', href: '/then-and-now' },
+  { label: 'Influencers', href: '/influencers' },
+  { label: 'Top 25', href: '/top-25' },
 ]
 
 const GITHUB_URL = 'https://github.com/ameer-maro/FLUXORA'
@@ -21,7 +21,7 @@ export default function Navbar() {
 
   return (
     <header className="nav">
-      <a className="nav__brand" href="#main">
+      <a className="nav__brand" href="/">
         <Logo className="nav__logo" />
         <span>Fluxora</span>
       </a>
@@ -53,7 +53,7 @@ export default function Navbar() {
             Star
           </span>
         </a>
-        <a className="btn btn--light nav__cta" href="#explore">Explore technology</a>
+        <a className="btn btn--light nav__cta" href="/#explore">Explore technology</a>
         <button
           className="nav__burger"
           type="button"
@@ -79,7 +79,7 @@ export default function Navbar() {
               </a>
             </li>
           </ul>
-          <a className="btn btn--flame nav__sheet-cta" href="#explore" onClick={() => setOpen(false)}>
+          <a className="btn btn--flame nav__sheet-cta" href="/#explore" onClick={() => setOpen(false)}>
             Explore technology
           </a>
         </div>

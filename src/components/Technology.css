@@ -7,6 +7,14 @@
 .technology__card { min-height: 235px; padding: clamp(24px, 3vw, 38px); border: 1px solid var(--hair); border-radius: 20px; background: linear-gradient(145deg, rgba(255, 93, 20, .12), rgba(255, 255, 255, .025)); }
 .technology__card h3 { font-family: var(--font-display); font-size: clamp(23px, 2vw, 30px); line-height: 1.15; letter-spacing: -.03em; }
 .technology__card p { margin-top: 20px; color: var(--ink-soft); }
+.technology__links .technology__card { display: flex; flex-direction: column; transition: transform .4s var(--ease-out), border-color .4s; }
+.technology__links .technology__card:hover { transform: translateY(-8px); border-color: rgba(255, 138, 31, .6); }
+.technology__links .technology__card span { margin-top: auto; padding-top: 30px; color: var(--flame-lit); font-weight: 600; }
+.technology__section h2, .technology__intro, .technology__card { animation: technology-rise .9s var(--ease-out) both; }
+.technology__card:nth-child(2) { animation-delay: .1s; }
+.technology__card:nth-child(3) { animation-delay: .2s; }
+@keyframes technology-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .technology__section h2, .technology__intro, .technology__card { animation: none; } }
 .technology__split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 100px); align-items: start; }
 .technology__split .technology__intro { margin-top: 0; }
 .technology__steps { display: grid; gap: 22px; }

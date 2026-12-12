@@ -2,10 +2,10 @@ import { GitHub, Logo } from './icons.jsx'
 import './Footer.css'
 
 const links = [
-  { label: 'Explore', href: '#explore' },
-  { label: 'How It Works', href: '#how-it-works' },
-  { label: 'About', href: '#about' },
-  { label: 'Insights', href: '#insights' },
+  { label: 'Explore', href: '/#explore' },
+  { label: 'Then & Now', href: '/then-and-now' },
+  { label: 'Influencers', href: '/influencers' },
+  { label: 'Top 25', href: '/top-25' },
 ]
 
 export default function Footer() {
@@ -13,7 +13,7 @@ export default function Footer() {
     <footer className="foot">
       <div className="foot__top">
         <div className="foot__brand">
-          <a className="foot__logo" href="#main">
+          <a className="foot__logo" href="/">
             <Logo className="foot__logo-mark" />
             <span>Fluxora</span>
           </a>
