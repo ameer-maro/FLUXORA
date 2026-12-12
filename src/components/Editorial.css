@@ -17,6 +17,16 @@
 .editorial__list li:hover { color: var(--flame-lit); padding-left: 12px; }
 .editorial__list li::before { content: counter(person, decimal-leading-zero); color: var(--flame-lit); font-family: var(--font-body); font-size: 12px; }
 .editorial__list li span:last-child { margin-left: auto; font-size: 18px; }
+.editorial__list li button { display: flex; align-items: center; gap: 20px; width: 100%; text-align: left; cursor: pointer; }
+.editorial__list li button span:last-child { margin-left: auto; }
+.editorial__overlay { position: fixed; z-index: 50; inset: 0; display: grid; place-items: center; padding: 18px; background: rgba(8, 2, 0, .8); backdrop-filter: blur(16px); animation: editorial-rise .3s both; }
+.editorial__dialog { position: relative; display: grid; grid-template-columns: minmax(180px, 320px) minmax(0, 440px); gap: 35px; align-items: center; width: min(820px, 100%); padding: 24px; border: 1px solid var(--hair); border-radius: 24px; background: #2a0b02; box-shadow: 0 30px 90px rgba(0,0,0,.5); }
+.editorial__dialog img { width: 100%; height: 340px; object-fit: cover; border-radius: 14px; background: #421605; }
+.editorial__dialog h2 { font-family: var(--font-display); font-size: clamp(34px, 4vw, 58px); line-height: 1; letter-spacing: -.05em; }
+.editorial__dialog p:not(.editorial__eyebrow) { margin: 20px 0; color: var(--ink-soft); }
+.editorial__dialog a { color: var(--flame-lit); text-decoration: underline; text-underline-offset: 5px; }
+.editorial__close { position: absolute; top: 10px; right: 18px; font-size: 32px; }
+@media (max-width: 620px) { .editorial__dialog { grid-template-columns: 1fr; max-height: 90svh; overflow: auto; } .editorial__dialog img { height: 210px; } }
 .editorial__next { display: inline-flex; margin-top: 65px; padding-bottom: 10px; border-bottom: 1px solid var(--flame-lit); color: var(--flame-lit); font-weight: 600; }
 @keyframes editorial-rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 700px) { .editorial__comparison-head { margin-left: 0; } .editorial__comparison { grid-template-columns: 1fr 1fr; } .editorial__comparison h2 { grid-column: 1 / -1; } .editorial__grid, .editorial__list { grid-template-columns: 1fr; } }

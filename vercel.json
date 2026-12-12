@@ -2,6 +2,7 @@
   "rewrites": [
     { "source": "/then-and-now", "destination": "/index.html" },
     { "source": "/influencers", "destination": "/index.html" },
-    { "source": "/top-25", "destination": "/index.html" }
+    { "source": "/top-25", "destination": "/index.html" },
+    { "source": "/explore", "destination": "/index.html" }
   ]
 }

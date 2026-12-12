@@ -2,7 +2,7 @@ import { GitHub, Logo } from './icons.jsx'
 import './Footer.css'
 
 const links = [
-  { label: 'Explore', href: '/#explore' },
+  { label: 'Explore apps', href: '/explore' },
   { label: 'Then & Now', href: '/then-and-now' },
   { label: 'Influencers', href: '/influencers' },
   { label: 'Top 25', href: '/top-25' },

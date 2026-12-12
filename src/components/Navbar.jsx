@@ -3,7 +3,7 @@ import { Close, GitHub, Logo, Menu, Star } from './icons.jsx'
 import './Navbar.css'
 
 const links = [
-  { label: 'Explore', href: '/#explore' },
+  { label: 'Explore apps', href: '/explore' },
   { label: 'Then & Now', href: '/then-and-now' },
   { label: 'Influencers', href: '/influencers' },
   { label: 'Top 25', href: '/top-25' },
@@ -53,7 +53,7 @@ export default function Navbar() {
             Star
           </span>
         </a>
-        <a className="btn btn--light nav__cta" href="/#explore">Explore technology</a>
+        <a className="btn btn--light nav__cta" href="/explore">Explore apps</a>
         <button
           className="nav__burger"
           type="button"
@@ -79,8 +79,8 @@ export default function Navbar() {
               </a>
             </li>
           </ul>
-          <a className="btn btn--flame nav__sheet-cta" href="/#explore" onClick={() => setOpen(false)}>
-            Explore technology
+          <a className="btn btn--flame nav__sheet-cta" href="/explore" onClick={() => setOpen(false)}>
+            Explore apps
           </a>
         </div>
       )}
